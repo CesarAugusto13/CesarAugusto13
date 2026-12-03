@@ -48,13 +48,6 @@ Plataforma web para gestão de atividades escolares. Centraliza atividades, turm
 
 **Stack:** Next.js, React, JavaScript, CSS Modules, Axios, Node.js, Express, MongoDB, Mongoose, JWT, Bcrypt, Git.
 
-## Estatísticas do GitHub
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=CesarAugusto13&show_icons=true&hide_border=true&theme=transparent" alt="Estatísticas do GitHub" height="150">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=CesarAugusto13&layout=compact&hide_border=true&theme=transparent" alt="Linguagens mais usadas" height="150">
-</p>
-
 ## Vamos conversar?
 
 Estou aberto a oportunidades de desenvolvimento e análise de sistemas, com disponibilidade em período integral e contratação CLT.

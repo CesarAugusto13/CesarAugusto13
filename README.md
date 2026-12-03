@@ -1,42 +1,62 @@
-# 👋 Olá Mundo, eu sou o César Augusto!
+<h1 align="center">Olá, eu sou o César Augusto 👋</h1>
 
-🎓 Formado em Análise e Desenvolvimento de Sistemas pela UNASP e atualmente cursando Full Stack Development pela FIAP
-💻 Desenvolvedor web e entusiasta de tecnologia  
-🌱 Atualmente estudando **Node e React**  
-🎯 Objetivo: Tenho como objetivo atuar em uma squad de desenvolvimento para aprimorar minhas habilidades
+<p align="center">
+  <b>Desenvolvedor Júnior Full Stack</b> | JavaScript, Next.js, Node.js, PHP e SQL<br>
+  São Paulo, SP | Disponível para CLT, período integral
+</p>
 
-## ⚡ Tecnologias e Ferramentas
-![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![C#](https://img.shields.io/badge/-C%23-239120?style=flat-square&logo=c-sharp&logoColor=white)
-![MySQL](https://img.shields.io/badge/-MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![OutSystems](https://img.shields.io/badge/-OutSystems-E53238?style=flat-square&logo=outsystems&logoColor=white)
-![PHP](https://img.shields.io/badge/-PHP-777BB4?style=flat-square&logo=php&logoColor=white)
-![Node.js](https://img.shields.io/badge/-Node.js-339933?style=flat-square&logo=node.js&logoColor=white)
-![MongoDB](https://img.shields.io/badge/-MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
-![React](https://img.shields.io/badge/-React-61DAFB?style=flat-square&logo=react&logoColor=black)
-![Postman](https://img.shields.io/badge/-Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
-![Git](https://img.shields.io/badge/-Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/-GitHub-181717?style=flat-square&logo=github&logoColor=white)
-![GitLab](https://img.shields.io/badge/-GitLab-FC6D26?style=flat-square&logo=gitlab&logoColor=white)
+<p align="center">
+  <a href="https://cesaraugusto13.github.io"><img src="https://img.shields.io/badge/Portf%C3%B3lio-acessar-2f4bff?style=for-the-badge" alt="Portfólio"></a>
+  <a href="https://www.linkedin.com/in/c%C3%A9sar-augusto-de-.oliveira-santos/"><img src="https://img.shields.io/badge/LinkedIn-conectar-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="mailto:cesiha13@gmail.com"><img src="https://img.shields.io/badge/E--mail-enviar-ea4335?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail"></a>
+</p>
 
-## 📊 Estatísticas
-![César's GitHub stats](https://github-readme-stats.vercel.app/api?username=CesarAugusto13&show_icons=true&theme=radical)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=CesarAugusto13&layout=compact&theme=radical)
+---
 
+## Sobre mim
 
-## 🚀 Projetos em destaque
-- [📚 **Blog Educacional Dinâmico**](https://github.com/CesarAugusto13/BlogFiap)  
-  Plataforma para professores e alunos com posts dinâmicos (**Back-end em Node.js**)
+- 🎓 Tecnólogo em **Análise e Desenvolvimento de Sistemas** (UNASP) e pós-graduação em **Full Stack Development** (FIAP).
+- 💼 Estagiei na **Auditto Tecnologia**, desenvolvendo e mantendo funcionalidades web em PHP, testando APIs REST com Postman e trabalhando em time ágil (Scrum) com Git, pull requests e code review.
+- 🛠️ Construo aplicações completas: do levantamento do problema e protótipo das telas até a API, o front-end, os testes e a correção de bugs.
+- 🌱 Estou em busca da minha primeira vaga como **desenvolvedor ou analista de sistemas júnior**, para entregar soluções funcionais e de qualidade e crescer junto ao time.
+- 🌎 Idiomas: Português (nativo), Inglês (intermediário) e Espanhol (básico).
 
-- [💼 **Portfólio Pessoal**](https://cesaraugusto13.github.io/CesarPortifolio/)  
-  Projeto de portfólio apresentando minhas experiências e tecnologias
+## Tecnologias
 
-## 🌐 Conecte-se comigo
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-000?style=for-the-badge&logo=linkedin&logoColor=0E76A8)](https://www.linkedin.com/in/c%C3%A9sar-augusto-de-oliveira-santos/)
-[![Gmail](https://img.shields.io/badge/Gmail-000?style=for-the-badge&logo=gmail&logoColor=EA4335)](mailto:cesiha13@gmail.com)
-[![WhatsApp](https://img.shields.io/badge/WhatsApp-000?style=for-the-badge&logo=whatsapp&logoColor=25D366)](https://wa.me/5511963610258)
+<p>
+  <img src="https://skillicons.dev/icons?i=js,react,nextjs,nodejs,express,php,cs,py&perline=8" alt="Linguagens e frameworks"><br>
+  <img src="https://skillicons.dev/icons?i=html,css,jquery,mysql,mongodb,git,postman&perline=8" alt="Front-end, bancos de dados e ferramentas">
+</p>
 
+| Área | Tecnologias |
+|---|---|
+| **Linguagens** | JavaScript, Node.js (Express), PHP, C#, Python |
+| **Front-end** | React, Next.js, HTML5, CSS3 (CSS Modules), jQuery |
+| **Bancos de dados** | MySQL, MongoDB (Mongoose), SQL Server, Oracle |
+| **Ferramentas** | Git, Postman, APIs REST, JWT, Axios, OutSystems |
+| **Metodologias** | Scrum, dailies, sprints |
 
-## 🎉 Curiosidades
-- 🎮 Gosto de jogos de RPG e estratégia
-- 📖 Apaixonado por aprender novas tecnologias  
+## Projeto em destaque
+
+### 🎒 [EduPronto](https://github.com/CesarAugusto13/EduPronto)
+
+Plataforma web para gestão de atividades escolares. Centraliza atividades, turmas, matérias e prazos dos professores, no lugar de papel, planilhas e mensagens.
+
+- API REST com **autenticação JWT** e senhas criptografadas com **Bcrypt**.
+- Front-end em **Next.js** consumindo a API via **Axios**.
+- CRUD de atividades com filtros, ordenação por critérios, dashboard de atividades recentes e gerenciamento de perfil.
+
+**Stack:** Next.js, React, JavaScript, CSS Modules, Axios, Node.js, Express, MongoDB, Mongoose, JWT, Bcrypt, Git.
+
+## Estatísticas do GitHub
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=CesarAugusto13&show_icons=true&hide_border=true&theme=transparent" alt="Estatísticas do GitHub" height="150">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=CesarAugusto13&layout=compact&hide_border=true&theme=transparent" alt="Linguagens mais usadas" height="150">
+</p>
+
+## Vamos conversar?
+
+Estou aberto a oportunidades de desenvolvimento e análise de sistemas, com disponibilidade em período integral e contratação CLT.
+
+📧 [cesiha13@gmail.com](mailto:cesiha13@gmail.com) | 💼 [LinkedIn](https://www.linkedin.com/in/c%C3%A9sar-augusto-de-.oliveira-santos/) | 🌐 [Portfólio](https://cesaraugusto13.github.io)
